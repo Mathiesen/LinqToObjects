@@ -9,4 +9,9 @@ public class Customer
     public string Country { get; set; }
     public DateTime RegistrationDate { get; set; }
     public bool IsPremium { get; set; }
+
+    public override string ToString()
+    {
+        return $"Id: {CustomerID}, Name: {Name}, Email: {Email}";
+    }
 }

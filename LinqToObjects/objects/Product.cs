@@ -9,4 +9,9 @@ public class Product
     public int StockQuantity { get; set; }
     public double Rating { get; set; }
     public DateTime LaunchDate { get; set; }
+
+    public override string ToString()
+    {
+        return $"Id: {ProductID}, Name: {Name}, Price: {Price}";
+    }
 }
